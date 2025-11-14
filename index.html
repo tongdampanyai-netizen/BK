@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เงินเข้าBK (1)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/image/icon.png" type="image/png">
+</head>
+<body>
+<div class="container">
+    <div class="display-container">
+        <div class="display" id="display">
+            <canvas id="canvas" width="732" height="1280"></canvas>
+            <button onclick="downloadImage()">คัดลอกเป็นรูปภาพ</button>
+        </div>
+    </div>
+    <div class="form-container">
+        <h1>เงินเข้าBK (1)</h1>
+        <div class="form">
+            <label for="datetime_plus_one">เวลาแจ้งเตือน</label>
+            <input type="time" id="datetime_plus_one" oninput="updateDisplay()">
+            <button id="powerSavingMode" onclick="togglePowerSavingMode()">โหมดประหยัดพลังงาน</button>
+            <label for="senderaccount1">บัญชี</label>
+            <input type="text" id="senderaccount1" value="xxx-x-x5529-x" oninput="updateDisplay()">
+            <label for="money01">เงินเข้าจำนวนเงิน</label>
+            <input type="text" id="money01" value="30,650.00" oninput="updateDisplay()">
+            <label for="datetime">เวลาเงินเข้า</label>
+            <input type="datetime-local" id="datetime" oninput="updateDisplay()">
+        </div>
+    </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
